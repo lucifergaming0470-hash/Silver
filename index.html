@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="page1">
+  <h2>Hey! I made something for you 💕</h2>
+  <img src="gifs/hug.gif">
+ <div class="buttons">
+  <button onclick="nextPage(3)">YES</button>
+  <button id="noBtn">NO</button>
+</div>
+</div>
+
+<div class="container hidden" id="page2">
+  <h2>How dare you 😤</h2>
+  <img src="gifs/angry.gif">
+  <button onclick="nextPage(3)">Try Again</button>
+</div>
+
+<div class="container hidden" id="page3">
+  <h2>That's a good girl 💖</h2>
+  <img src="gifs/kiss.gif">
+  <button onclick="nextPage(4)">Next</button>
+</div>
+
+<div class="container hidden" id="page4">
+  <h2>Will you be my Valentine? 🌹</h2>
+  <img src="gifs/valentine.gif">
+  <div class="buttons">
+    <button onclick="nextPage(5)">YES</button>
+    <button onclick="nope()">NO</button>
+  </div>
+</div>
+
+<div class="container hidden" id="page5">
+  <h2>Gift for you 🎁</h2>
+  <img src="gifs/gift1.gif">
+  <img src="gifs/gift2.gif">
+  <button onclick="nextPage(6)">Open</button>
+</div>
+
+<div class="container hidden" id="page6">
+  <h2>Love Coupon 💌</h2>
+  <p>Redeem for unlimited cuddles 🤗</p>
+  <button onclick="nextPage(7)">Next</button>
+</div>
+
+<div class="container hidden" id="page7">
+  <h2>My Letter For You ❤️</h2>
+  <p>
+    I don’t know how I got so lucky,<br>
+    but choosing you is my favorite thing.<br>
+    Happy Valentine’s Day 💕
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

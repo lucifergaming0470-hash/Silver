@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff0f5;
+  text-align: center;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+.hidden {
+  display: none;
+}
+
+img {
+  width: 250px;
+  margin: 20px 0;
+}
+
+button {
+  background: pink;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
